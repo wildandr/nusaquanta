@@ -16,13 +16,13 @@ export const metadata = {
     template: "%s | Nusa Quanta",
   },
   description:
-    "We turn complex challenges into practical solutions with AI, software, and hardware.",
+    "Nusa Quanta builds custom software, trains AI models and prototypes connected hardware in Yogyakarta, Indonesia. Explore our projects and try the CCTV demo.",
   keywords: [
     "Nusa Quanta",
     "software engineering Indonesia",
     "AI Indonesia",
     "data engineering",
-    "quantitative analysis",
+    "computer vision",
     "machine learning",
   ],
   alternates: {
@@ -47,10 +47,10 @@ const jsonLd = {
   url: siteUrl,
   email: "hello@nusaquanta.tech",
   description:
-    "A technology and engineering partner in Yogyakarta working across AI, software, and hardware.",
+    "Nusa Quanta builds software and computer vision systems and prototypes connected devices in Yogyakarta, Indonesia.",
   knowsAbout: [
     "Artificial Intelligence",
-    "Quantitative Analysis",
+    "Computer Vision",
     "Data Engineering",
     "Software Development",
   ],

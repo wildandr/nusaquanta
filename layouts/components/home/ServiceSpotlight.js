@@ -111,7 +111,7 @@ export default function ServiceSpotlight({ children }) {
         <div className="spotlight" ref={preview}>
           <div className="spotlight-heading">
             <h2>AI Safety<span> Monitoring</span></h2>
-            <Link href="/project/20#demo">Explore demo <LinkArrow /></Link>
+            <Link href="/project/20#demo">Review alerts <LinkArrow /></Link>
           </div>
           <div className="spotlight-frame">
             <div className="spotlight-screen">

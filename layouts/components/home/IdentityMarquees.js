@@ -4,10 +4,10 @@ import { useEffect, useRef } from 'react';
 import Image from 'next/image';
 
 const phrases = [
-  'Product strategy',
-  'Experience design',
-  'Engineering',
-  'Data & AI',
+  'Computer vision',
+  'Software engineering',
+  'Connected devices',
+  'Technology consulting',
 ];
 
 function PhraseSet({ reverse = false }) {

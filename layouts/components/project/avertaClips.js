@@ -17,7 +17,7 @@ export const clips = [
     rule: 'Fire detection',
     events: [
       { frame: 0, label: 'Test begins' },
-      { frame: 60, label: 'Flame detected', alert: 'Visible flame detected' },
+      { frame: 60, label: 'Flame detected', alert: 'Possible fire' },
     ],
   },
   {
@@ -25,7 +25,7 @@ export const clips = [
     name: 'Smoke',
     rule: 'Smoke detection',
     events: [
-      { frame: 0, label: 'Smoke detected', alert: 'Smoke plume detected' },
+      { frame: 0, label: 'Smoke detected', alert: 'Possible smoke' },
     ],
   },
 ];

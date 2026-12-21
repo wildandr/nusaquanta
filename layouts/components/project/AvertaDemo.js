@@ -25,8 +25,8 @@ function CameraReplay({ camera }) {
       <div className="flex items-center bg-black">
         {failed ? (
           <div role="alert" className="flex aspect-video w-full flex-col items-center justify-center gap-4 text-white">
-            <p>Could not load the recording.</p>
-            <button className="text-primary underline" onClick={() => setFailed(false)}>Retry</button>
+            <p>This recording couldn’t load.</p>
+            <button className="text-primary underline" onClick={() => setFailed(false)}>Try again</button>
           </div>
         ) : (
           <video ref={video} className="aspect-video w-full" controls muted playsInline preload="metadata"
@@ -39,7 +39,7 @@ function CameraReplay({ camera }) {
           <h3 className="text-xl font-semibold tracking-tight">{camera.rule}</h3>
           <dl className="mt-4 grid grid-cols-2 border-y border-line/15 py-3">
             <div>
-              <dt className="text-sm text-muted">{current.people == null ? 'Test' : 'In view'}</dt>
+              <dt className="text-sm text-muted">{current.people == null ? 'Test type' : 'People in view'}</dt>
               <dd className="text-3xl font-semibold tabular-nums">{current.people ?? camera.name}</dd>
             </div>
             <div className="border-l border-line/15 pl-5">
@@ -91,7 +91,7 @@ export default function AvertaDemo() {
         </div>
         <CameraReplay key={camera.id} camera={camera} />
       </div>
-      <p className="mt-4 text-sm text-muted">Recorded AI detections on test footage. Select an event to pause at that moment.</p>
+      <p className="mt-4 text-sm text-muted">These test clips show recorded detections. Select an event to pause the video at that point.</p>
     </section>
   );
 }

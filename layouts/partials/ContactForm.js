@@ -13,10 +13,10 @@ export default function ContactForm() {
   const handleSubmit = (e) => {
     e.preventDefault();
     const subject = encodeURIComponent(
-      `Website inquiry${name ? ` from ${name}` : ""}`
+      `Project inquiry${name ? ` from ${name}` : ""}`
     );
     const body = encodeURIComponent(
-      `${message}\n\n—\nDari: ${name || "-"}${email ? ` <${email}>` : ""}`
+      [message, [name, email].filter(Boolean).join("\n")].filter(Boolean).join("\n\n")
     );
     window.location.href = `mailto:${EMAIL}?subject=${subject}&body=${body}`;
   };
@@ -58,14 +58,14 @@ export default function ContactForm() {
           required
           rows={4}
           className="h-full w-full resize-none bg-transparent px-4 py-3 focus:outline-none"
-          placeholder="Your message..."
+          placeholder="What would you like to build or improve?"
         />
         <div className="flex justify-end">
           <button
             type="submit"
             className="mb-2 mr-2 cursor-pointer rounded-full bg-primary px-6 py-2 font-reddit-sans font-semibold text-black transition-opacity hover:opacity-80 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
           >
-            Open email app <LinkArrow />
+            Continue in email <LinkArrow />
           </button>
         </div>
       </div>

@@ -7,8 +7,9 @@ type CaseStudy = {
   shortTitle: string
   industry: string
   summary: string
-  challenge: string
-  solution: string
+  notes?: string
+  challenge?: string
+  solution?: string
   outcome?: string
   metric?: string
   metricLabel?: string
@@ -83,7 +84,7 @@ export async function getProjectDetail(id: string | number) {
     challenge: curated?.challenge || null,
     solution: curated?.solution || null,
     outcome: curated?.outcome || null,
-    description: project.detail?.description || '',
+    description: curated?.notes || project.detail?.description || '',
     team: (project.team || []).map((member: AnyDoc, index: number) => {
       const person = people.find((item) => item.fullName === member.person)
       return {

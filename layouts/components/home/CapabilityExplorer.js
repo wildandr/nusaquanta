@@ -18,15 +18,15 @@ export default function CapabilityExplorer({ cards }) {
         )}
         <div>
           <h3>AI &amp; Computer Vision</h3>
-          <p>We build tools that help teams review images and video. Our CCTV system for HSO flags potential safety issues and shows operators the footage behind each alert.</p>
-          <Link href="/project/20#demo">Review the detections <span aria-hidden="true"><LinkArrow /></span></Link>
+          <p>We train models to flag images and video that need a closer look. For HSO, we built a CCTV system that shows operators the exact footage behind a safety alert.</p>
+          <Link href="/project/20#demo">Try the CCTV demo <span aria-hidden="true"><LinkArrow /></span></Link>
         </div>
       </article>
 
       <article className="service-row">
         <h3>Software Engineering</h3>
         <div>
-          <p>We build mobile apps, websites and dashboards, and connect them to the systems your team already uses.</p>
+          <p>We build web platforms and mobile apps that connect to your existing systems. For a travel agency, that meant bringing bookings and customer records into one dashboard.</p>
           {software && <Link href={`/project/${software.id}`}>Explore {software.title} <span aria-hidden="true"><LinkArrow /></span></Link>}
         </div>
       </article>
@@ -36,7 +36,7 @@ export default function CapabilityExplorer({ cards }) {
           <span className="research-label">Research &amp; development</span>
           <h3>IoT &amp; Hardware</h3>
         </div>
-        <p>We prototype connected devices and explore how sensors can send equipment readings to a dashboard for remote monitoring.</p>
+        <p>We prototype connected devices so operators can monitor equipment remotely using sensor readings on a dashboard.</p>
       </article>
 
       <article className="service-row">
@@ -44,14 +44,14 @@ export default function CapabilityExplorer({ cards }) {
           <span className="research-label">Research &amp; development</span>
           <h3>Cybersecurity</h3>
         </div>
-        <p>We explore how teams can manage access to their systems and spot unusual activity in network and application logs.</p>
+        <p>Our research focuses on who can access a system and how to spot unusual activity in network and application logs.</p>
       </article>
 
       <article className="service-row">
         <h3>Technology Consulting</h3>
         <div>
-          <p>We review your systems and workflows, identify what needs to change and plan the steps for an upgrade or cloud migration.</p>
-          <a href="#contact">Discuss your systems <span aria-hidden="true"><LinkArrow /></span></a>
+          <p>Planning an upgrade or a move to the cloud? We map how your systems depend on one another and help you decide what to change first.</p>
+          <a href="#contact">Discuss an upgrade <span aria-hidden="true"><LinkArrow /></span></a>
         </div>
       </article>
     </section>

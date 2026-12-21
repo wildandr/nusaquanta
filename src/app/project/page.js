@@ -4,7 +4,7 @@ import { getProjectCards } from "@/lib/queries";
 export const metadata = {
   title: "Projects & Case Studies",
   description:
-    "Explore Nusa Quanta's digital product work across web platforms, product design, mobile experiences, and data & AI.",
+    "Try our CCTV safety demo and explore projects in dental screening, university orientation, travel bookings and more.",
   alternates: { canonical: "/project" },
 };
 

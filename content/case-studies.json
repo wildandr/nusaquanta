@@ -2,42 +2,131 @@
   "20": {
     "shortTitle": "AI Safety Monitoring",
     "industry": "Workplace safety",
-    "summary": "Averta flags potential safety issues on CCTV. Try the demo to review hard hat checks, fire and smoke detection.",
-    "challenge": "How can safety teams find the few seconds that need attention across multiple camera feeds?",
-    "solution": "Averta pairs each alert with the camera, timestamp and marked footage. Operators can see what triggered the alert and decide whether to act."
+    "summary": "Try the Averta demo to see how operators review CCTV alerts for missing hard hats, fire and smoke.",
+    "challenge": "When several cameras are running at once, how does an operator know which moment to review?",
+    "solution": "Averta links each alert to a camera and a timestamp. A box marks the area that triggered the alert so the operator can check the footage before deciding what to do.",
+    "notes": "### Hard hat checks\n\nAt the gate, the system finds each person in the frame and checks for a hard hat. A green box marks a detected helmet. Amber means the operator should take a closer look. A camera can miss a helmet if something blocks its view.\n\n### Fire and smoke detection\n\nIn the fire test, a box appears when the model first detects a flame. In the smoke test, the box follows a plume across a stairwell. Both clips show a cropped view of the test area.\n\n### About the demo\n\nThe recordings show the model’s results on test footage. We obscured faces and location labels for privacy."
   },
   "1": {
     "shortTitle": "Senyumin",
     "industry": "Healthcare",
-    "summary": "An AI-assisted dental screening and patient record workflow built for faster examinations.",
-    "challenge": "Manual dental checks and individual record entry made large-scale screening difficult with limited clinical staff.",
-    "solution": "A connected AI screening, web record, and QR-based patient workflow reduces repeated manual entry.",
-    "outcome": "The project documentation reports that checks and record-keeping went from 3–5 minutes to around 30 seconds per patient.",
-    "metric": "~30 sec",
-    "metricLabel": "per patient, down from 3–5 min"
+    "summary": "Senyumin helps dentists screen students and record their findings during school visits.",
+    "challenge": "At a school outreach event, a handful of dentists had thousands of students to examine. Each check and record entry took three to five minutes.",
+    "solution": "We worked with dentists to connect AI screening and patient records in a web app. A QR scan brings up the right record so staff can save findings without retyping patient details.",
+    "outcome": "per patient for the examination and record entry, according to the project team.",
+    "metric": "About 30 seconds",
+    "metricLabel": "per patient, down from three to five minutes",
+    "notes": "### At the screening table\n\nA staff member scans the patient’s QR code. The dentist reviews the screening results and records the findings during the same visit. Patients can access and update their information through the web app.\n\n### Testing with dentists and patients\n\nWe tested the prototype in a controlled setting. Dentists helped us assess the screening results, and patients tried the steps for accessing their records. We used feedback from both groups to revise the prototype."
+  },
+  "2": {
+    "shortTitle": "Denteksi",
+    "industry": "Healthcare",
+    "summary": "A web app for dental teams to review AI screening results and update patient records.",
+    "notes": "### One record per patient\n\nWhen dentists see many patients in a session, entering details by hand takes time away from examinations. Denteksi connects a QR scan to a patient record so the team can open it during the check.\n\n### Clinical review\n\nWe worked with dentists to understand how they document an examination. The prototype brings the model’s findings into the web app for review. Patients can also access their own information and update their details."
   },
   "3": {
     "shortTitle": "PPSMB UGM 2023",
-    "industry": "Education & events",
-    "summary": "A digital orientation hub connecting new students to information, groups, and interactive experiences.",
-    "challenge": "New students needed one clear place to find orientation information and their assigned groups.",
-    "solution": "A responsive information platform with group search and an augmented reality experience.",
-    "outcome": "The project documentation reports approximately 70,000 users in its first two weeks.",
-    "metric": "~70K",
-    "metricLabel": "users in the first two weeks"
+    "industry": "Education",
+    "summary": "New students at Universitas Gadjah Mada could look up their orientation group and find the events they needed to attend.",
+    "challenge": "Thousands of new students needed to find their assigned group and check where to go on the first day.",
+    "solution": "We put group search and the orientation program on the same mobile website. Organizers could publish updates through Strapi as the program changed.",
+    "metric": "About 70,000",
+    "metricLabel": "users in the first two weeks",
+    "outcome": "people used the site in the first two weeks after launch.",
+    "notes": "### Finding a group on a phone\n\nStudents could search for their assigned group, then check the program and university announcements without leaving the site. We built the interface in Next.js and connected it to the organizers’ content management system.\n\n### Augmented reality\n\nStudents could also try an augmented reality feature in their browser. We used AR.js so they could access it from the orientation site."
+  },
+  "4": {
+    "shortTitle": "Scanocular",
+    "industry": "Healthcare",
+    "summary": "Scanocular helps clinicians review eye scans for signs of cataracts, glaucoma and diabetic retinopathy.",
+    "notes": "### Reviewing an eye scan\n\nThe mobile app presents findings from an AI model alongside the patient’s electronic record. A clinician can review the findings in the context of that patient’s history.\n\n### Keeping a record\n\nThe GEMASTIK project explored how to use a blockchain to keep a history of entries in electronic medical records. Interviews with patients, clinicians and administrators informed the design of each view."
+  },
+  "5": {
+    "shortTitle": "Herbacare",
+    "industry": "Healthcare",
+    "summary": "Herbacare lets people identify plants with a phone camera and book a consultation with a traditional medicine practitioner.",
+    "notes": "### Learning about a plant\n\nSmarTCAM uses a camera image to suggest a plant species. Readers can then explore the plant guide and recipes in EduTCAM or ask the app’s chatbot a question.\n\n### Booking a consultation\n\nThe mobile app also includes appointment booking with certified practitioners of traditional and complementary medicine in Indonesia. The project version was distributed outside the public app stores."
+  },
+  "6": {
+    "shortTitle": "Reconchain",
+    "industry": "Sustainability",
+    "summary": "Producers and distributors record emissions along a supply chain. Shoppers scan a QR code to see the product’s carbon footprint.",
+    "notes": "### Following a product through the supply chain\n\nThe Android app gives producers and distributors separate permissions to record emissions at each stage. A blockchain stores the entries so participants can check the history behind a product’s total.\n\n### Two views of the same data\n\nA shopper sees product information after scanning a code. The businesses behind that product can use the same records to prepare emissions reports and calculate carbon tax estimates."
+  },
+  "7": {
+    "shortTitle": "Covchain",
+    "industry": "Healthcare",
+    "summary": "A mobile app for tracing COVID-19 vaccine shipments and checking distribution records.",
+    "notes": "### Tracking vaccine distribution\n\nCovchain gives distribution teams a way to check the history of a vaccine shipment. The team designed it to help spot discrepancies in distribution records and trace damaged shipments.\n\n### Recording transfers\n\nWe built the Android interface in Java and XML and used VEXANIUM smart contracts to record transfers. [View the Covchain repository](https://github.com/rasyidk/covchainApp)"
+  },
+  "8": {
+    "shortTitle": "BEM KM UGM",
+    "industry": "Education",
+    "summary": "A publishing site for UGM’s student executive board, with research, events and information for prospective members.",
+    "notes": "### Getting to know the board\n\nStudents can explore the board’s profile, read its studies and see upcoming activities before deciding whether to join. Outside organizations can also find opportunities to collaborate.\n\n### Publishing throughout the year\n\nWe used WordPress so the board could maintain its own profiles, publish articles and update the event calendar."
+  },
+  "9": {
+    "shortTitle": "Porsenigama 2023",
+    "industry": "Sports and arts",
+    "summary": "Students could check schedules, results and standings during UGM’s annual sports and arts festival.",
+    "notes": "### Following a competition\n\nVisitors could look up a sport or arts category, see who was competing and check the latest standings. The schedule helped participants and spectators plan around events running at the same time.\n\n### Updating results\n\nOrganizers managed event details and results in Strapi. The Next.js website displayed updates as the festival progressed."
+  },
+  "10": {
+    "shortTitle": "Finnovate",
+    "industry": "Financial services",
+    "summary": "A mobile app where students can manage money, make transactions and learn about personal finance.",
+    "notes": "### Financial education in the app\n\nWe spoke with students and financial institutions about the tools people use to manage money. Their feedback shaped a mobile experience that places learning materials alongside financial tools.\n\n### Connecting financial services\n\nWe built the mobile interface in React Native. A Node.js and Express backend connects the app to financial services and stores records in MySQL."
+  },
+  "11": {
+    "shortTitle": "Propertio",
+    "industry": "Real estate",
+    "summary": "Property developers can manage units across projects and discuss the details with clients from an Android phone.",
+    "notes": "### From a development to a single unit\n\nDevelopers can open a project, find a unit and update its details. Clients can view project information and contact the developer about their requirements.\n\n### Keeping both sides up to date\n\nThe Android app uses Kotlin and connects to a Laravel backend. The same backend handles project updates and communication between developers and clients."
   },
   "12": {
     "shortTitle": "VerdeWoods",
     "industry": "Hospitality",
-    "summary": "A digital experience for discovering cabins and handling reservations.",
-    "challenge": "Guests need a simple path from exploring accommodation to making a reservation.",
-    "solution": "A cabin booking experience that brings property discovery and reservation into one flow."
+    "summary": "Guests can browse cabins and make a reservation. Hosts manage cabin details and bookings on the same site.",
+    "challenge": "The details guests rely on when choosing a cabin are the same ones hosts need to keep current.",
+    "solution": "We built a booking website with separate views for guests and hosts. Hosts edit cabin details and manage reservations from the same system guests use to book.",
+    "notes": "### Choosing a cabin\n\nGuests can compare cabins, read the details of a stay and make a reservation from a phone or computer.\n\n### Managing reservations\n\nThe host view brings cabin listings and reservations together. We used React and Tailwind CSS for the interface and Supabase to share updates between the two views."
+  },
+  "13": {
+    "shortTitle": "Siap Pintar BP2MI",
+    "industry": "Public sector",
+    "summary": "Indonesian migrant workers can find training materials and support services before leaving home and while working abroad.",
+    "notes": "### Preparing for work abroad\n\nWe interviewed migrant workers and the people who support them to understand what information they need before departure and once they arrive. Those conversations shaped how we organized the learning materials.\n\n### Finding support\n\nWorkers can browse educational resources and find information about available support services. We built the site in Laravel for Indonesia’s migrant worker protection agency, BP2MI."
+  },
+  "14": {
+    "shortTitle": "PIONIR UGM 2024",
+    "industry": "Education",
+    "summary": "UGM’s orientation site gave new students a program guide, live chat and notifications about changes.",
+    "notes": "### During orientation\n\nStudents could read the booklet, browse Pionirpedia and check activities on their phones. Live chat gave them a place to ask questions, and push notifications alerted them to updates.\n\n### Beyond the schedule\n\nThe site also included a gallery and Gamatopia, a game for incoming students. Organizers managed content in Strapi, and we built the progressive web app with Next.js and Tailwind CSS."
+  },
+  "15": {
+    "shortTitle": "Lustrum XI",
+    "industry": "Education",
+    "summary": "A timeline for students, faculty and alumni to follow UGM’s civil engineering anniversary events.",
+    "notes": "### Planning a visit\n\nThe timeline connects each date to its event description. Visitors can explore the anniversary program and choose which activities to attend.\n\n### Working with sponsors\n\nProspective sponsors can review partnership opportunities and find the organizing committee’s contact details. We prototyped the site in Figma and built it with Next.js and Tailwind CSS."
+  },
+  "16": {
+    "shortTitle": "Gamapreneur Expo",
+    "industry": "Events",
+    "summary": "Students, small businesses and visitors could explore the business case competition, public market and talks at the Gadjah Mada Entrepreneur Expo.",
+    "notes": "### Finding the right event\n\nStudents could check the Business Case Competition details, while visitors could plan around talks on finance and entrepreneurship. The schedule brought both parts of the expo together.\n\n### Pasar Rakyat\n\nThe market section introduced visitors to products and services from local businesses. We worked from a Figma prototype and built the website with Next.js, TypeScript and Tailwind CSS."
   },
   "17": {
     "shortTitle": "Paradisonesia",
     "industry": "Travel",
-    "summary": "A travel operations experience connecting packages, bookings, and customer management.",
-    "challenge": "Travel operations need a clearer way to manage offerings, bookings, and customer information.",
-    "solution": "A dashboard-centered workflow for managing travel packages and reservations."
+    "summary": "Agents at PT Paradiso Mitra Wisata manage travel packages, reservations and customer details in one dashboard.",
+    "challenge": "When a booking changes, the travel agent needs the itinerary, customer details and latest reservation status together.",
+    "solution": "We interviewed staff and travel agents, then designed a dashboard around the booking. Agents can update the reservation, check the package and keep the customer informed.",
+    "notes": "### Keeping travelers informed\n\nThe dashboard gives agents an overview of packages and bookings. Notifications tell agents and customers when the status of a reservation changes.\n\n### Planning future trips\n\nReports show booking trends and customer preferences. We prototyped these views in Figma and built the dashboard with Vue and Tailwind CSS."
+  },
+  "18": {
+    "shortTitle": "KOMATIK UGM",
+    "industry": "Education",
+    "summary": "A site where UGM students can meet the university’s technology community and explore its activities before joining.",
+    "notes": "### Meeting the community\n\nMember profiles introduce the people behind Komunitas Mahasiswa TIK UGM. Students can read about the group’s goals and see what members do together.\n\n### Getting involved\n\nActivity information, contact details and social channels give prospective members a way to reach the group. We designed the page in Figma and built it with Next.js and Tailwind CSS."
   }
 }

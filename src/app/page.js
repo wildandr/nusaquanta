@@ -8,19 +8,19 @@ import { CrossedRibbons } from '@components/home/IdentityMarquees';
 import { getProjectCards } from '@/lib/queries';
 
 const experience = [
-  [20, 'Workplace safety', 'AI Safety Monitoring', 'Review hard hat checks, fire and smoke detection in a CCTV demo.'],
-  [13, 'Public sector', 'BP2MI', 'Learning resources for Indonesian migrant workers.'],
-  [3, 'Education', 'Universitas Gadjah Mada', 'An orientation portal for students to find events and group assignments.'],
-  [1, 'Healthcare', 'Senyumin', 'Dental screening and digital patient records for clinical teams.'],
-  [17, 'Travel', 'PT Paradiso Mitra Wisata', 'A dashboard for travel packages, customers and reservations.'],
+  [20, 'Workplace safety', 'AI Safety Monitoring', 'Review CCTV alerts for missing hard hats, fire and smoke.'],
+  [13, 'Public sector', 'BP2MI', 'Indonesian workers can find training and support before moving abroad.'],
+  [3, 'Education', 'Universitas Gadjah Mada', 'New students can look up their group and orientation schedule.'],
+  [1, 'Healthcare', 'Senyumin', 'Dentists can record findings during school screenings.'],
+  [17, 'Travel', 'PT Paradiso Mitra Wisata', 'Travel agents can check a reservation and see who booked it.'],
 ];
 
 const process = [
-  ['01', 'Discover', 'Talk to users and map the work they need to do.'],
-  ['02', 'Define', 'Agree on the problem, scope, and priorities.'],
-  ['03', 'Design', 'Test the flow and interface before development.'],
-  ['04', 'Build', 'Develop and test the product with your team.'],
-  ['05', 'Improve', 'Use feedback to fix what slows people down.'],
+  ['01', 'Discover', 'We walk through a typical day with the people who will use the system.'],
+  ['02', 'Define', 'Together we choose the first problem to solve and agree on how to measure progress.'],
+  ['03', 'Design', 'Your team tries a prototype using a familiar task. We revise the parts that slow them down.'],
+  ['04', 'Build', 'We build the software and test how it works with your existing tools.'],
+  ['05', 'Improve', 'After launch, we review feedback with your team and decide what to fix next.'],
 ];
 
 export default async function Home() {
@@ -38,16 +38,16 @@ export default async function Home() {
       <section className="studio-profile" aria-labelledby="company-title">
         <div>
           <p className="studio-label">PT Nusa Quanta Indonesia</p>
-          <h2 id="company-title">Creative technology<br />from <span>Yogyakarta.</span></h2>
+          <h2 id="company-title">Based in<br /><span>Yogyakarta.</span></h2>
         </div>
         <dl>
           <div>
             <dt>Our vision</dt>
-            <dd>We want small teams, large companies and government agencies to have access to technology that fits the way they work.</dd>
+            <dd>People who use software every day should help shape it. That goes for teams in small businesses, large companies and public agencies alike.</dd>
           </div>
           <div>
             <dt>Our mission</dt>
-            <dd>We work with the people who run a service to find where they lose time. We build software, test AI models and prototype devices to help them handle those tasks.</dd>
+            <dd>We build tools that cut down on routine work, from entering patient records during a school dental screening to finding a safety incident in hours of CCTV footage.</dd>
           </div>
         </dl>
       </section>

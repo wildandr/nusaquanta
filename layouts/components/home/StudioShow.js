@@ -7,18 +7,18 @@ import Link from 'next/link';
 import { HeroRibbon } from './IdentityMarquees';
 
 const captions = {
-  20: 'Try the CCTV demo for hard hat checks, fire and smoke detection.',
-  1: 'Dental screening and patient records for clinical teams.',
+  20: 'See how CCTV footage becomes a safety alert.',
+  1: 'Dentists use a QR code to open a patient’s screening record.',
   3: 'New UGM students can find their orientation groups and events.',
   12: 'Guests can explore cabins and make a reservation.',
-  17: 'A dashboard for managing travel packages, bookings, and customers.',
-  10: 'A mobile app for managing finances and learning about money.',
-  9: 'Live updates from the UGM sports festival.',
-  5: 'A guide to traditional medicine with consultation booking.',
-  11: 'An Android app for property developers to manage projects and units.',
-  14: 'A guide to orientation activities for new students at UGM.',
-  6: 'A mobile app for tracking industrial carbon emissions.',
-  18: 'A website introducing UGM’s student technology community.',
+  17: 'Travel agents manage bookings and guest details in one place.',
+  10: 'Students learn about money as they manage their finances.',
+  9: 'Follow the schedule and standings at UGM’s sports and arts festival.',
+  5: 'Identify a plant with your camera or book a consultation.',
+  11: 'Property developers track individual units on Android.',
+  14: 'New students can check the program and ask questions in live chat.',
+  6: 'Scan a product code to see its carbon footprint.',
+  18: 'Meet the people behind UGM’s technology community.',
   8: 'A guide to the UGM student executive board and its activities.',
 };
 
@@ -78,7 +78,7 @@ export default function StudioShow({ cards }) {
           <div className="studio-copy">
             <p className="studio-label">Technology &amp; Engineering Partner</p>
             <h1>Nusa<br /><span>Quanta</span></h1>
-            <p>We turn complex challenges into practical solutions with AI, Software, and Hardware.</p>
+            <p>We build custom software, train AI models and prototype hardware for your team.</p>
             <div className="studio-actions">
               <a className="studio-cta" href="#selected-work">Selected work <span aria-hidden="true">↓</span></a>
             </div>
@@ -96,7 +96,7 @@ export default function StudioShow({ cards }) {
                 ? <p>{captions[current.id] || current.summary}</p>
                 : <p className="studio-touch-hint">Tap to preview. Tap again to open.</p>}
             </div>
-            <Link href="/project">All work <LinkArrow /></Link>
+            <Link href="/project">All projects <LinkArrow /></Link>
           </div>
           <div className="studio-grid" onPointerLeave={(event) => {
             if (event.pointerType === 'mouse') preview(null);
@@ -126,7 +126,7 @@ export default function StudioShow({ cards }) {
         </div>
         <div className="studio-finale">
           <h2>Let’s build<br /><span>together.</span></h2>
-          <Link className="studio-cta" href="/#contact">Start a conversation <LinkArrow /></Link>
+          <Link className="studio-cta" href="/#contact">Discuss a project <LinkArrow /></Link>
         </div>
         <div className="studio-blinds" aria-hidden="true">
           {Array.from({ length: 12 }, (_, i) => <i key={i} />)}
