@@ -18,7 +18,7 @@ const projects = projectsJson as AnyDoc[]
 const people = peopleJson as AnyDoc[]
 const caseStudies = caseStudiesJson as Record<string, CaseStudy>
 const PLACEHOLDER = '/images/project/placeholder.png'
-const featuredIds = [1, 3, 12, 17]
+const featuredIds = [20, 1, 3, 12, 17]
 
 function readableText(markdown = ''): string {
   return markdown

@@ -1,4 +1,11 @@
 {
+  "20": {
+    "shortTitle": "AI Safety Monitoring",
+    "industry": "Workplace safety",
+    "summary": "Averta flags potential safety issues on CCTV. Try the demo to review hard hat checks, fire and smoke detection.",
+    "challenge": "How can safety teams find the few seconds that need attention across multiple camera feeds?",
+    "solution": "Averta pairs each alert with the camera, timestamp and marked footage. Operators can see what triggered the alert and decide whether to act."
+  },
   "1": {
     "shortTitle": "Senyumin",
     "industry": "Healthcare",

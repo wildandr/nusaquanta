@@ -1,11 +1,13 @@
 import ExperienceList from '@components/home/ExperienceList';
 import Link from 'next/link';
 import StudioShow from '@components/home/StudioShow';
+import ServiceSpotlight from '@components/home/ServiceSpotlight';
 import CapabilityExplorer from '@components/home/CapabilityExplorer';
 import { CrossedRibbons } from '@components/home/IdentityMarquees';
 import { getProjectCards } from '@/lib/queries';
 
 const experience = [
+  [20, 'Workplace safety', 'AI Safety Monitoring', 'Review hard hat checks, fire and smoke detection in a CCTV demo.'],
   [13, 'Public sector', 'BP2MI', 'Learning resources for Indonesian migrant workers.'],
   [3, 'Education', 'Universitas Gadjah Mada', 'An orientation portal for students to find events and group assignments.'],
   [1, 'Healthcare', 'Senyumin', 'Dental screening and digital patient records for clinical teams.'],
@@ -22,7 +24,7 @@ const process = [
 
 export default async function Home() {
   const { cards } = await getProjectCards();
-  const selection = [1, 3, 12, 17, 10, 9, 5, 11, 14, 6, 18, 8]
+  const selection = [20, 1, 3, 12, 17, 10, 9, 5, 11, 14, 6, 18]
     .map((id) => cards.find((card) => card.id === id))
     .filter((card) => card?.imageUrl);
 
@@ -49,7 +51,9 @@ export default async function Home() {
         </dl>
       </section>
 
-      <CapabilityExplorer cards={cards} />
+      <ServiceSpotlight>
+        <CapabilityExplorer cards={cards} />
+      </ServiceSpotlight>
 
       <section className="studio-experience" aria-labelledby="experience-title">
         <div>

@@ -6,6 +6,7 @@ import Link from 'next/link';
 import { HeroRibbon } from './IdentityMarquees';
 
 const captions = {
+  20: 'Try the CCTV demo for hard hat checks, fire and smoke detection.',
   1: 'Dental screening and patient records for clinical teams.',
   3: 'New UGM students can find their orientation groups and events.',
   12: 'Guests can explore cabins and make a reservation.',

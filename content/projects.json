@@ -1,5 +1,16 @@
 [
   {
+    "id": 20,
+    "title": "Averta AI Video Intelligence",
+    "slug": "averta",
+    "image": "/images/home/project/averta.png",
+    "categories": ["Workplace safety"],
+    "products": ["Machine learning", "Web dashboard"],
+    "detail": {
+      "description": "### At the gate\n\nAverta looks for people first, then checks each person for protective equipment. The green box marks a detected hard hat. An amber box asks the operator to check the footage. An obstructed view can hide a helmet.\n\n### Fire and smoke tests\n\nThe fire clip marks the first flame detection. The smoke clip follows a plume as it moves across a stairwell. Both tests use a cropped view of the area under observation.\n\n### About the recordings\n\nThese clips show recorded model results on test footage. Faces and location labels are obscured. Select an event to pause the recording and review the detection."
+    }
+  },
+  {
     "id": 1,
     "title": "Senyumin: Automated AI-Based Dental Disease Detection and Record System",
     "slug": "senyumin",
