@@ -9,11 +9,11 @@ const siteUrl = "https://nusaquanta.tech";
 export const metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: "Nusa Quanta | Digital Product Studio",
+    default: "Nusa Quanta | Technology & Engineering Partner",
     template: "%s | Nusa Quanta",
   },
   description:
-    "Nusa Quanta researches, designs, and builds digital products with teams in Yogyakarta, Indonesia.",
+    "We turn complex challenges into practical solutions with AI, software, and hardware.",
   keywords: [
     "Nusa Quanta",
     "software engineering Indonesia",
@@ -44,7 +44,7 @@ const jsonLd = {
   url: siteUrl,
   email: "hello@nusaquanta.tech",
   description:
-    "A digital product studio in Yogyakarta working across research, design, engineering, and data.",
+    "A technology and engineering partner in Yogyakarta working across AI, software, and hardware.",
   knowsAbout: [
     "Artificial Intelligence",
     "Quantitative Analysis",

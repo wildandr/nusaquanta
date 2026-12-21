@@ -1,10 +1,13 @@
 import { ImageResponse } from 'next/og'
+import { readFile } from 'node:fs/promises'
+import { join } from 'node:path'
 
 export const alt = 'PT Nusa Quanta Indonesia'
 export const size = { width: 1200, height: 630 }
 export const contentType = 'image/png'
 
-export default function OpengraphImage() {
+export default async function OpengraphImage() {
+  const logo = await readFile(join(process.cwd(), 'public/images/home/main_logo.svg'), 'base64')
   return new ImageResponse(
     (
       <div
@@ -29,23 +32,8 @@ export default function OpengraphImage() {
             marginBottom: 28,
           }}
         >
-          {/* Logo mark: NQ dalam kotak */}
-          <div
-            style={{
-              width: 96,
-              height: 96,
-              display: 'flex',
-              alignItems: 'center',
-              justifyContent: 'center',
-              backgroundColor: '#B8E930',
-              borderRadius: 24,
-              fontSize: 56,
-              fontWeight: 700,
-              color: '#050505',
-            }}
-          >
-            NQ
-          </div>
+          {/* eslint-disable-next-line @next/next/no-img-element -- ImageResponse renders the embedded logo directly. */}
+          <img src={`data:image/svg+xml;base64,${logo}`} alt="" width={78} height={82} />
           <div style={{ display: 'flex', fontSize: 40, fontWeight: 700, color: '#ffffff' }}>
             Nusa Quanta
           </div>
@@ -60,7 +48,7 @@ export default function OpengraphImage() {
             maxWidth: 950,
           }}
         >
-          AI, Quantitative Analysis & Data Engineering
+          Technology &amp; Engineering Partner
         </div>
         <div
           style={{
@@ -70,7 +58,7 @@ export default function OpengraphImage() {
             marginTop: 28,
           }}
         >
-          PT Nusa Quanta Indonesia — nusaquanta.tech
+          nusaquanta.tech
         </div>
       </div>
     ),
