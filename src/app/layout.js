@@ -5,9 +5,12 @@ import Footer from "@partials/Footer";
 import SmoothScrolling from "@components/smooth-scroll/SmoothScrolling";
 
 const siteUrl = "https://nusaquanta.tech";
+const deploymentUrl = process.env.VERCEL_PROJECT_PRODUCTION_URL
+  ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}`
+  : "https://nusaquanta-blue.vercel.app";
 
 export const metadata = {
-  metadataBase: new URL(siteUrl),
+  metadataBase: new URL(deploymentUrl),
   title: {
     default: "Nusa Quanta | Technology & Engineering Partner",
     template: "%s | Nusa Quanta",
@@ -23,7 +26,7 @@ export const metadata = {
     "machine learning",
   ],
   alternates: {
-    canonical: "/",
+    canonical: siteUrl,
   },
   openGraph: {
     type: "website",
