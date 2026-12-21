@@ -1,3 +1,4 @@
+import LinkArrow from '@components/LinkArrow';
 import ExperienceList from '@components/home/ExperienceList';
 import Link from 'next/link';
 import StudioShow from '@components/home/StudioShow';
@@ -58,7 +59,7 @@ export default async function Home() {
       <section className="studio-experience" aria-labelledby="experience-title">
         <div>
           <h2 id="experience-title">Industry experience</h2>
-          <Link href="/project">All projects <span aria-hidden="true">↗</span></Link>
+          <Link href="/project">All projects <span aria-hidden="true"><LinkArrow /></span></Link>
         </div>
         <ExperienceList projects={experience.map(([id, industry, name, description]) => ({
           id, industry, name, description,

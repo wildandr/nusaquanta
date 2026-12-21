@@ -1,5 +1,6 @@
 'use client';
 
+import LinkArrow from '@components/LinkArrow';
 import Link from 'next/link';
 import { useEffect, useRef, useState } from 'react';
 import { clips } from '../project/avertaClips';
@@ -110,7 +111,7 @@ export default function ServiceSpotlight({ children }) {
         <div className="spotlight" ref={preview}>
           <div className="spotlight-heading">
             <h2>AI Safety<span> Monitoring</span></h2>
-            <Link href="/project/20#demo">Explore demo ↗</Link>
+            <Link href="/project/20#demo">Explore demo <LinkArrow /></Link>
           </div>
           <div className="spotlight-frame">
             <div className="spotlight-screen">

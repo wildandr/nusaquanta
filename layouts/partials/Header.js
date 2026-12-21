@@ -1,4 +1,5 @@
 "use client";
+import LinkArrow from '@components/LinkArrow';
 import React, { useEffect, useRef, useState } from "react";
 import { usePathname } from "next/navigation";
 import { gsap } from "gsap";
@@ -150,7 +151,7 @@ const Header = () => {
                 </li>
               ))}
             </ul>
-            <Link href="#contact" className="ml-6 rounded-full bg-primary px-5 py-2 font-semibold text-black transition-colors hover:bg-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">Let&apos;s talk ↗</Link>
+            <Link href="#contact" className="ml-6 rounded-full bg-primary px-5 py-2 font-semibold text-black transition-colors hover:bg-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">Let&apos;s talk <LinkArrow /></Link>
           </div>
         </header>
       </div>
@@ -161,12 +162,12 @@ const Header = () => {
           {routes.map((route, index) => (
             <li key={route.path} className="border-t border-line/15">
               <Link href={route.path} onClick={() => setOpen(false)} aria-current={activePath === route.path ? "page" : undefined} className={`flex min-h-16 items-center justify-between gap-4 py-3 text-2xl font-semibold tracking-tight transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent ${activePath === route.path ? "text-accent" : "text-ink hover:text-accent"}`}>
-                <span>{route.title}</span><span className="text-xs font-medium tracking-widest text-accent">0{index + 1} ↗</span>
+                <span>{route.title}</span><span className="text-xs font-medium tracking-widest text-accent">0{index + 1} <LinkArrow /></span>
               </Link>
             </li>
           ))}
         </ul>
-        <Link href="#contact" onClick={() => setOpen(false)} className="mt-5 flex min-h-12 items-center justify-between rounded-full bg-primary px-5 font-semibold text-black transition-colors hover:bg-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary">Let&apos;s talk <span>↗</span></Link>
+        <Link href="#contact" onClick={() => setOpen(false)} className="mt-5 flex min-h-12 items-center justify-between rounded-full bg-primary px-5 font-semibold text-black transition-colors hover:bg-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary">Let&apos;s talk <span><LinkArrow /></span></Link>
       </div>}
     </nav>
   );

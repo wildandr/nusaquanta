@@ -1,5 +1,6 @@
 'use client';
 
+import LinkArrow from '@components/LinkArrow';
 import { useEffect, useRef, useState } from 'react';
 import Image from 'next/image';
 import Link from 'next/link';
@@ -41,7 +42,7 @@ export default function ExperienceList({ projects }) {
               <span className="studio-label">{industry}</span>
               <h3>{name}</h3>
               <p>{description}</p>
-              <span aria-hidden="true">↗</span>
+              <span aria-hidden="true"><LinkArrow /></span>
             </Link>
           </li>
         ))}

@@ -1,3 +1,4 @@
+import LinkArrow from '@components/LinkArrow';
 import Image from 'next/image';
 import Link from 'next/link';
 import ContactForm from '@partials/ContactForm';
@@ -13,7 +14,7 @@ export default function Footer() {
               What are you<br /><span className="text-primary">working on?</span>
             </h2>
             <p className="mt-8 max-w-lg text-lg leading-relaxed text-white/60">Send us the problem you&apos;re trying to solve and where you are in the process.</p>
-            <a href="mailto:hello@nusaquanta.tech" className="mt-8 inline-block border-b border-primary pb-2 text-lg font-semibold text-primary hover:text-white focus-visible:outline focus-visible:outline-primary">hello@nusaquanta.tech ↗</a>
+            <a href="mailto:hello@nusaquanta.tech" className="mt-8 inline-block border-b border-primary pb-2 text-lg font-semibold text-primary hover:text-white focus-visible:outline focus-visible:outline-primary">hello@nusaquanta.tech <LinkArrow /></a>
           </div>
           <div className="footer-form rounded-2xl border border-white/20 bg-[#111510] p-6 md:p-8"><ContactForm /></div>
         </div>

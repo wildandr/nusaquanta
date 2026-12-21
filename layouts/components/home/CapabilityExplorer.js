@@ -1,3 +1,4 @@
+import LinkArrow from '@components/LinkArrow';
 import Image from 'next/image';
 import Link from 'next/link';
 
@@ -18,7 +19,7 @@ export default function CapabilityExplorer({ cards }) {
         <div>
           <h3>AI &amp; Computer Vision</h3>
           <p>We build tools that help teams review images and video. Our CCTV system for HSO flags potential safety issues and shows operators the footage behind each alert.</p>
-          <Link href="/project/20#demo">Review the detections <span aria-hidden="true">↗</span></Link>
+          <Link href="/project/20#demo">Review the detections <span aria-hidden="true"><LinkArrow /></span></Link>
         </div>
       </article>
 
@@ -26,7 +27,7 @@ export default function CapabilityExplorer({ cards }) {
         <h3>Software Engineering</h3>
         <div>
           <p>We build mobile apps, websites and dashboards, and connect them to the systems your team already uses.</p>
-          {software && <Link href={`/project/${software.id}`}>Explore {software.title} <span aria-hidden="true">↗</span></Link>}
+          {software && <Link href={`/project/${software.id}`}>Explore {software.title} <span aria-hidden="true"><LinkArrow /></span></Link>}
         </div>
       </article>
 
@@ -50,7 +51,7 @@ export default function CapabilityExplorer({ cards }) {
         <h3>Technology Consulting</h3>
         <div>
           <p>We review your systems and workflows, identify what needs to change and plan the steps for an upgrade or cloud migration.</p>
-          <a href="#contact">Discuss your systems <span aria-hidden="true">↗</span></a>
+          <a href="#contact">Discuss your systems <span aria-hidden="true"><LinkArrow /></span></a>
         </div>
       </article>
     </section>

@@ -1,4 +1,5 @@
 "use client";
+import LinkArrow from '@components/LinkArrow';
 import { useState } from "react";
 
 const EMAIL = "hello@nusaquanta.tech";
@@ -64,7 +65,7 @@ export default function ContactForm() {
             type="submit"
             className="mb-2 mr-2 cursor-pointer rounded-full bg-primary px-6 py-2 font-reddit-sans font-semibold text-black transition-opacity hover:opacity-80 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
           >
-            Open email app ↗
+            Open email app <LinkArrow />
           </button>
         </div>
       </div>

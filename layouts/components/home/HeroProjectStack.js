@@ -1,5 +1,6 @@
 'use client';
 
+import LinkArrow from '@components/LinkArrow';
 import { useEffect, useState } from 'react';
 import Image from 'next/image';
 import Link from 'next/link';
@@ -72,7 +73,7 @@ function ProjectCard({ card, index, isFront, isQueued = false, reduceMotion }) {
         />
         <div className="absolute inset-x-0 bottom-0 flex items-end justify-between gap-3 bg-gradient-to-t from-black/85 to-transparent px-5 pb-5 pt-14 text-white">
           <div><span className="text-[10px] font-bold uppercase tracking-[.18em] text-primary">Selected work / {String(index + 1).padStart(2, '0')}</span><p className="mt-1 text-lg font-semibold md:text-xl">{card.title}</p></div>
-          <span className="text-2xl text-primary transition-transform group-hover:-translate-y-1 group-hover:translate-x-1" aria-hidden="true">↗</span>
+          <span className="text-2xl text-primary transition-transform group-hover:-translate-y-1 group-hover:translate-x-1" aria-hidden="true"><LinkArrow /></span>
         </div>
         <motion.span
           aria-hidden="true"
@@ -126,7 +127,7 @@ export default function HeroProjectStack({ cards = [] }) {
       {visibleCardIndexes.map((index) => (
         <ProjectCard key={cards[index].id} card={cards[index]} index={index} isFront={index === frontCardIndex} isQueued={index === queuedCardIndex && cards.length > 2} reduceMotion={reduceMotion} />
       ))}
-      <div className="pointer-events-none absolute bottom-[6%] left-0 z-[3] -rotate-[7deg] rounded-full border border-dashed border-primary bg-black px-5 py-3 text-[10px] font-bold uppercase tracking-widest text-primary md:text-xs">Ideas into use ↗</div>
+      <div className="pointer-events-none absolute bottom-[6%] left-0 z-[3] -rotate-[7deg] rounded-full border border-dashed border-primary bg-black px-5 py-3 text-[10px] font-bold uppercase tracking-widest text-primary md:text-xs">Ideas into use <LinkArrow /></div>
     </div>
   );
 }

@@ -1,3 +1,4 @@
+import LinkArrow from '@components/LinkArrow';
 import AvertaDemo from '@components/project/AvertaDemo';
 import Image from 'next/image';
 import Link from 'next/link';
@@ -39,6 +40,6 @@ export default async function ProjectDetail({ params }) {
 
     <section className="border-t border-line/15 bg-[var(--feature)] px-5 py-24 md:px-10 lg:px-16 lg:py-32"><div className="mx-auto grid max-w-[1480px] gap-10 lg:grid-cols-[.45fr_1fr]"><div><p className="text-xs font-bold uppercase tracking-[.22em] text-accent">Project notes</p><h2 className="mt-5 text-4xl font-semibold tracking-tight">A closer look.</h2></div><ReactMarkdown className="prose max-w-3xl text-muted prose-headings:font-semibold prose-headings:text-ink prose-a:text-accent prose-strong:text-ink prose-li:marker:text-accent">{project.description}</ReactMarkdown></div></section>
 
-    <section className="mx-auto max-w-[1480px] px-5 pb-28 md:px-10 lg:px-16"><div className="flex flex-wrap items-end justify-between gap-6 rounded-2xl bg-primary p-8 text-black md:p-12"><div><p className="text-xs font-bold uppercase tracking-widest">Have a project in mind?</p><h2 className="mt-3 text-3xl font-semibold md:text-5xl">Tell us what you need to build.</h2></div><Link href="#contact" className="rounded-full bg-black px-6 py-3 font-semibold text-primary transition-transform hover:-translate-y-1 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-black">Start a conversation ↗</Link></div></section>
+    <section className="mx-auto max-w-[1480px] px-5 pb-28 md:px-10 lg:px-16"><div className="flex flex-wrap items-end justify-between gap-6 rounded-2xl bg-primary p-8 text-black md:p-12"><div><p className="text-xs font-bold uppercase tracking-widest">Have a project in mind?</p><h2 className="mt-3 text-3xl font-semibold md:text-5xl">Tell us what you need to build.</h2></div><Link href="#contact" className="rounded-full bg-black px-6 py-3 font-semibold text-primary transition-transform hover:-translate-y-1 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-black">Start a conversation <LinkArrow /></Link></div></section>
   </main>;
 }

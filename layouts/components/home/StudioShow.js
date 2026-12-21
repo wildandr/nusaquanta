@@ -1,5 +1,6 @@
 'use client';
 
+import LinkArrow from '@components/LinkArrow';
 import { useEffect, useRef, useState } from 'react';
 import Image from 'next/image';
 import Link from 'next/link';
@@ -95,7 +96,7 @@ export default function StudioShow({ cards }) {
                 ? <p>{captions[current.id] || current.summary}</p>
                 : <p className="studio-touch-hint">Tap to preview. Tap again to open.</p>}
             </div>
-            <Link href="/project">All work ↗</Link>
+            <Link href="/project">All work <LinkArrow /></Link>
           </div>
           <div className="studio-grid" onPointerLeave={(event) => {
             if (event.pointerType === 'mouse') preview(null);
@@ -118,14 +119,14 @@ export default function StudioShow({ cards }) {
                   }
                 }}>
                 <Image unoptimized src={card.imageUrl} alt="" width={837} height={518} />
-                <span>{card.title} ↗</span>
+                <span>{card.title} <LinkArrow /></span>
               </Link>
             ))}
           </div>
         </div>
         <div className="studio-finale">
           <h2>Let’s build<br /><span>together.</span></h2>
-          <Link className="studio-cta" href="/#contact">Start a conversation ↗</Link>
+          <Link className="studio-cta" href="/#contact">Start a conversation <LinkArrow /></Link>
         </div>
         <div className="studio-blinds" aria-hidden="true">
           {Array.from({ length: 12 }, (_, i) => <i key={i} />)}
