@@ -1,4 +1,5 @@
 import "./globals.css";
+import "./studio.css";
 import Header from "@partials/Header";
 import Footer from "@partials/Footer";
 import SmoothScrolling from "@components/smooth-scroll/SmoothScrolling";
@@ -8,11 +9,11 @@ const siteUrl = "https://nusaquanta.tech";
 export const metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: "Nusa Quanta — Digital Product Studio",
+    default: "Nusa Quanta | Digital Product Studio",
     template: "%s | Nusa Quanta",
   },
   description:
-    "Nusa Quanta is a digital product studio bringing strategy, design, engineering, and data together to build useful experiences.",
+    "Nusa Quanta researches, designs, and builds digital products with teams in Yogyakarta, Indonesia.",
   keywords: [
     "Nusa Quanta",
     "software engineering Indonesia",
@@ -43,7 +44,7 @@ const jsonLd = {
   url: siteUrl,
   email: "hello@nusaquanta.tech",
   description:
-    "A digital product studio bringing strategy, design, engineering, and data together.",
+    "A digital product studio in Yogyakarta working across research, design, engineering, and data.",
   knowsAbout: [
     "Artificial Intelligence",
     "Quantitative Analysis",
@@ -54,8 +55,13 @@ const jsonLd = {
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="en">
+    <html lang="en" suppressHydrationWarning>
       <head>
+        <script dangerouslySetInnerHTML={{ __html: `
+          try {
+            if (localStorage.getItem('nq-theme') === 'light') document.documentElement.dataset.studioTheme = 'light';
+          } catch {}
+        ` }} />
         <link
           rel="preload"
           href="https://fonts.googleapis.com/css2?family=Reddit+Sans:ital,wght@0,200..900;1,200..900&display=swap"

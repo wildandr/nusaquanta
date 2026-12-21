@@ -1,31 +1,76 @@
-"use client";
+import Image from 'next/image';
+import Link from 'next/link';
 
-import { useState } from "react";
-import Image from "next/image";
-import Link from "next/link";
-
-const capabilities = [
-  { label: "Product design", detail: "Research, strategy, and interfaces made around real needs.", projectIndex: 2 },
-  { label: "Web platforms", detail: "Reliable experiences and systems that make complicated work feel simple.", projectIndex: 1 },
-  { label: "Mobile experiences", detail: "Useful, connected journeys for people on the move.", projectIndex: 3 },
-  { label: "Data & AI", detail: "Applied intelligence shaped by a practical problem—not a trend.", projectIndex: 0 },
-];
+function ServiceArt({ src }) {
+  return (
+    <div className="service-art">
+      <Image src={src} alt="" fill sizes="(min-width: 960px) 30vw, 90vw" />
+    </div>
+  );
+}
 
 export default function CapabilityExplorer({ cards }) {
-  const [active, setActive] = useState(0);
-  const current = capabilities[active];
-  const project = cards[current.projectIndex];
+  const software = cards.find((card) => card.id === 17);
 
-  return <section className="mx-auto max-w-[1480px] px-5 py-28 md:px-10 lg:px-16 lg:py-40">
-    <div className="grid gap-8 lg:grid-cols-[.65fr_1fr] lg:items-end"><p className="text-xs font-bold uppercase tracking-[.22em] text-primary">What we bring to the table</p><h2 className="max-w-3xl text-4xl font-semibold leading-[1.05] tracking-[-.05em] md:text-6xl">Different disciplines.<br /><span className="text-white/40">One useful outcome.</span></h2></div>
-    <div className="mt-14 grid gap-8 lg:grid-cols-[.8fr_1.2fr] lg:gap-16">
-      <div className="border-t border-white/20" role="tablist" aria-label="Explore capabilities">
-        {capabilities.map((item, index) => <button key={item.label} type="button" id={`cap-tab-${index}`} role="tab" aria-selected={active === index} aria-controls="cap-panel" onClick={() => setActive(index)} className={`flex w-full items-center justify-between border-b border-white/20 py-6 text-left text-[clamp(1.35rem,2.4vw,2.5rem)] font-medium tracking-tight transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary ${active === index ? "text-primary" : "text-white/55 hover:text-white"}`}><span><span className="mr-5 align-top text-xs">0{index + 1}</span>{item.label}</span><span aria-hidden="true">↗</span></button>)}
+  return (
+    <section className="studio-services" id="services" aria-labelledby="services-title">
+      <h2 id="services-title">Services</h2>
+      <div className="service-grid">
+        <article className="service-ai">
+          <div>
+            <h3>AI &amp; Computer Vision</h3>
+            <p>We build AI tools for reviewing images and video. Our CCTV monitoring system for HSO uses computer vision to flag events for review.</p>
+            <Link href="/project/1">AI in dental screening <span aria-hidden="true">↗</span></Link>
+          </div>
+          <div className="service-art">
+            <Image src="/images/home/traffic-demo.svg" fill alt="Illustration of vehicles marked with detection boxes on a road" />
+            <span>Vehicle detection illustration</span>
+          </div>
+        </article>
+
+        <article className="service-software">
+          <div>
+            <h3>Software Engineering</h3>
+            <p>We build mobile apps, websites and dashboards, and connect them to the systems your team already uses.</p>
+            {software && <Link href={`/project/${software.id}`}>Explore {software.title} <span aria-hidden="true">↗</span></Link>}
+          </div>
+          {software?.imageUrl && <ServiceArt src={software.imageUrl} />}
+        </article>
+
+        <article>
+          <div>
+            <span className="research-label">Research &amp; development</span>
+            <h3>IoT &amp; Hardware</h3>
+            <p>We prototype connected devices and explore how sensors can send equipment readings to a dashboard for remote monitoring.</p>
+          </div>
+          <ServiceArt src="/images/home/homeInnovation_IOT.webp" />
+        </article>
+
+        <article>
+          <div>
+            <span className="research-label">Research &amp; development</span>
+            <h3>Cybersecurity</h3>
+            <p>We explore how teams can manage access to their systems and spot unusual activity in network and application logs.</p>
+          </div>
+          <ServiceArt src="/images/home/homeInnovation_BLOCKCHAIN.webp" />
+        </article>
+
+        <article className="service-advisory">
+          <div>
+            <h3>Technology Consulting</h3>
+            <p>We review your systems and workflows, identify what needs to change and plan the steps for an upgrade or cloud migration.</p>
+            <a href="#contact">Discuss your systems <span aria-hidden="true">↗</span></a>
+          </div>
+          <div aria-hidden="true" className="service-art systems-map">
+            <svg viewBox="0 0 400 152" fill="none">
+              <path d="M0 22H83Q98 22 108 37L126 61Q136 76 150 76H400M0 130H83Q98 130 108 115L126 91Q136 76 150 76M0 76H154M247 76Q264 76 275 62L294 38Q304 22 320 22H400M247 76Q264 76 275 90L294 114Q304 130 320 130H400" stroke="currentColor" strokeWidth="1.5" />
+              {[22,76,130].map((y) => <g key={y}><circle cx="70" cy={y} r="5" fill="currentColor" /><circle cx="330" cy={y} r="5" fill="currentColor" /></g>)}
+              <circle cx="200" cy="76" r="51" fill="#141020" stroke="currentColor" />
+              <image href="/images/home/main_logo.svg" x="170" y="46" width="60" height="60" />
+            </svg>
+          </div>
+        </article>
       </div>
-      <div id="cap-panel" role="tabpanel" aria-labelledby={`cap-tab-${active}`} className="overflow-hidden rounded-2xl border border-white/15 bg-[#151515]">
-        <div className="relative aspect-[1.55] overflow-hidden"><Image key={project.id} src={project.imageUrl} alt={`${project.title} project interface`} fill sizes="(min-width: 1024px) 50vw, 90vw" className="object-cover" /><div className="absolute inset-x-0 bottom-0 h-24 bg-gradient-to-t from-[#151515] to-transparent" /></div>
-        <div className="p-6 md:p-8"><p className="text-sm uppercase tracking-widest text-primary">Featured example / {project.industry}</p><h3 className="mt-3 text-3xl font-semibold">{project.title}</h3><p className="mt-3 max-w-xl text-white/60">{current.detail} {project.summary}</p><Link href={`/project/${project.id}`} className="mt-6 inline-flex gap-5 border-b border-primary pb-1 font-semibold text-primary hover:gap-8 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary">See the project <span aria-hidden="true">↗</span></Link></div>
-      </div>
-    </div>
-  </section>;
+    </section>
+  );
 }

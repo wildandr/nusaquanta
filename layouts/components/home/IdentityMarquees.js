@@ -76,8 +76,8 @@ function LoopStrip({ reverse = false, seconds = 34 }) {
 
 export function HeroRibbon() {
   return (
-    <div aria-hidden="true" className="pointer-events-none absolute left-1/2 top-0 z-[10000] h-36 w-screen -translate-x-1/2 overflow-hidden md:h-52">
-      <div className="hidden absolute -left-[10%] -top-2 w-[120%] rotate-[6deg] bg-primary text-black lg:flex lg:top-8 lg:rotate-[6deg]">
+    <div aria-hidden="true" className="studio-tape pointer-events-none absolute left-0 w-full">
+      <div className="absolute -left-[10%] flex w-[120%] -rotate-[3deg] bg-primary text-black">
         <LoopStrip seconds={36} />
       </div>
     </div>

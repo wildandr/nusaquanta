@@ -1,63 +1,80 @@
+import ExperienceList from '@components/home/ExperienceList';
 import Link from 'next/link';
-import HomeShowcase from '@components/home/HomeShowcase';
+import StudioShow from '@components/home/StudioShow';
 import CapabilityExplorer from '@components/home/CapabilityExplorer';
-import HeroProjectStack from '@components/home/HeroProjectStack';
-import { CrossedRibbons, HeroRibbon } from '@components/home/IdentityMarquees';
-import { getProjectCards, getShowcaseCards } from '@/lib/queries';
+import { CrossedRibbons } from '@components/home/IdentityMarquees';
+import { getProjectCards } from '@/lib/queries';
+
+const experience = [
+  [13, 'Public sector', 'BP2MI', 'Learning resources for Indonesian migrant workers.'],
+  [3, 'Education', 'Universitas Gadjah Mada', 'An orientation portal for students to find events and group assignments.'],
+  [1, 'Healthcare', 'Senyumin', 'Dental screening and digital patient records for clinical teams.'],
+  [17, 'Travel', 'PT Paradiso Mitra Wisata', 'A dashboard for travel packages, customers and reservations.'],
+];
 
 const process = [
-  ['01', 'Discover', 'Understand your users, business, and the problem worth solving.'],
-  ['02', 'Define', 'Turn research into a focused product direction and clear priorities.'],
-  ['03', 'Design', 'Shape useful, intuitive experiences before the build begins.'],
-  ['04', 'Build', 'Engineer and test the product with your team, not in a silo.'],
-  ['05', 'Improve', 'Learn from real use and keep making the experience better.'],
+  ['01', 'Discover', 'Talk to users and map the work they need to do.'],
+  ['02', 'Define', 'Agree on the problem, scope, and priorities.'],
+  ['03', 'Design', 'Test the flow and interface before development.'],
+  ['04', 'Build', 'Develop and test the product with your team.'],
+  ['05', 'Improve', 'Use feedback to fix what slows people down.'],
 ];
 
 export default async function Home() {
-  const [featured, { cards }] = await Promise.all([getShowcaseCards(), getProjectCards()]);
-  const featuredIds = new Set(featured.map((card) => card.id));
-  const heroCards = [...featured, ...cards.filter((card) => !featuredIds.has(card.id))];
+  const { cards } = await getProjectCards();
+  const selection = [1, 3, 12, 17, 10, 9, 5, 11, 14, 6, 18, 8]
+    .map((id) => cards.find((card) => card.id === id))
+    .filter((card) => card?.imageUrl);
 
   return (
-    <main className="min-h-screen w-full overflow-x-clip bg-black font-reddit-sans text-white">
-      <section className="relative mx-auto grid min-h-[790px] max-w-[1600px] items-center gap-12 px-5 pb-24 pt-32 md:px-10 lg:min-h-[850px] lg:grid-cols-[1.06fr_.94fr] lg:px-16 lg:pt-28">
-        <HeroRibbon />
-        <div className="relative z-10 min-w-0 max-w-[780px]">
-          <p className="mb-7 flex items-center gap-3 text-xs font-bold uppercase tracking-[.22em] text-primary"><span className="h-px w-9 bg-primary" /> Independent digital product studio</p>
-          <h1 className="text-[clamp(3rem,8.2vw,9rem)] font-semibold leading-[.88] tracking-[-.065em]">Complex ideas.<br /><span className="text-primary">Clear impact.</span></h1>
-          <p className="mt-9 text-lg leading-relaxed text-white/65 md:text-xl" style={{ maxWidth: 'min(36rem, calc(100vw - 40px))' }}>We design and build digital products where thoughtful experience meets serious engineering—from first question to real-world use.</p>
-          <div className="mt-10 flex flex-wrap gap-3">
-            <Link href="/project" className="inline-flex min-h-12 items-center gap-9 rounded-full bg-primary px-6 font-semibold text-black transition-transform hover:-translate-y-1 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary">Explore our work <span aria-hidden="true">↗</span></Link>
-            <Link href="/#contact" className="inline-flex min-h-12 items-center gap-9 rounded-full border border-white/30 px-6 font-semibold transition-colors hover:border-primary hover:text-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary">Start a conversation <span aria-hidden="true">↗</span></Link>
-          </div>
-        </div>
-        <HeroProjectStack cards={heroCards} />
-      </section>
-
-      <section className="border-y border-white/15 bg-[#10120e] px-5 py-8 md:px-10 lg:px-16" aria-label="Studio at a glance">
-        <div className="mx-auto grid max-w-[1480px] gap-8 md:grid-cols-3 md:gap-0">
-          <div className="md:border-r md:border-white/15 md:pr-8"><p className="text-4xl font-semibold tracking-tight text-primary md:text-5xl">{cards.length}</p><p className="mt-1 text-sm text-white/60">projects in our archive</p></div>
-          <div className="md:border-r md:border-white/15 md:px-8"><p className="text-4xl font-semibold tracking-tight text-primary md:text-5xl">04</p><p className="mt-1 text-sm text-white/60">connected capabilities</p></div>
-          <div className="md:pl-8"><p className="text-4xl font-semibold tracking-tight text-primary md:text-5xl">{String(process.length).padStart(2, '0')}</p><p className="mt-1 text-sm text-white/60">steps from discovery to improvement</p></div>
-        </div>
-      </section>
+    <main className="studio-home min-h-screen w-full overflow-x-clip bg-black font-reddit-sans text-white">
+      <StudioShow cards={selection} />
 
       <CrossedRibbons />
-      <CapabilityExplorer cards={featured} />
-      <HomeShowcase cards={featured} />
 
-      <section className="mx-auto max-w-[1480px] px-5 py-28 md:px-10 lg:px-16 lg:py-40">
-        <div className="grid gap-8 lg:grid-cols-2"><p className="text-xs font-bold uppercase tracking-[.22em] text-primary">How we work / 01—05</p><h2 className="max-w-2xl text-4xl font-semibold leading-[1.04] tracking-[-.045em] md:text-6xl">Good work comes from a clear process—and room to explore.</h2></div>
-        <div className="mt-16 grid border-t border-white/20 md:grid-cols-5">
-          {process.map(([number, title, body]) => <div key={number} className="border-b border-white/20 py-7 md:border-r md:px-5 md:last:border-r-0"><p className="text-sm text-primary">{number} /</p><h3 className="mt-10 text-2xl font-semibold">{title}</h3><p className="mt-3 max-w-xs text-sm leading-relaxed text-white/55">{body}</p></div>)}
+      <section className="studio-profile" aria-labelledby="company-title">
+        <div>
+          <p className="studio-label">PT Nusa Quanta Indonesia</p>
+          <h2 id="company-title">Creative technology<br />from <span>Yogyakarta.</span></h2>
         </div>
+        <dl>
+          <div>
+            <dt>Our vision</dt>
+            <dd>We want small teams, large companies and government agencies to have access to technology that fits the way they work.</dd>
+          </div>
+          <div>
+            <dt>Our mission</dt>
+            <dd>We work with the people who run a service to find where they lose time. We build software, test AI models and prototype devices to help them handle those tasks.</dd>
+          </div>
+        </dl>
       </section>
 
-      <section className="border-t border-white/15 bg-[#141812] px-5 py-24 md:px-10 lg:py-32">
-        <div className="mx-auto grid max-w-[1480px] gap-10 lg:grid-cols-[.8fr_1.2fr] lg:items-end">
-          <div><p className="text-xs font-bold uppercase tracking-[.22em] text-primary">Built by people, for people</p><h2 className="mt-7 text-5xl font-semibold leading-[.98] tracking-[-.055em] md:text-7xl">Curiosity is part of the work.</h2></div>
-          <div className="lg:max-w-xl lg:justify-self-end"><p className="text-lg leading-relaxed text-white/65">We bring design, engineering, data, and experimentation together. Get to know the thinking and the connected disciplines behind the products.</p><Link href="/about" className="mt-8 inline-flex items-center gap-8 border-b border-primary pb-2 font-semibold text-primary hover:gap-12 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary">Get to know us <span aria-hidden="true">↗</span></Link></div>
+      <CapabilityExplorer cards={cards} />
+
+      <section className="studio-experience" aria-labelledby="experience-title">
+        <div>
+          <h2 id="experience-title">Industry experience</h2>
+          <Link href="/project">All projects <span aria-hidden="true">↗</span></Link>
         </div>
+        <ExperienceList projects={experience.map(([id, industry, name, description]) => ({
+          id, industry, name, description,
+          imageUrl: cards.find((card) => card.id === id)?.imageUrl,
+        }))} />
+      </section>
+
+      <section className="studio-process" aria-labelledby="process-title">
+        <div>
+          <h2 id="process-title">How we work</h2>
+        </div>
+        <ol>
+          {process.map(([number, title, body]) => (
+            <li key={number}>
+              <span aria-hidden="true">{number}</span>
+              <h3>{title}</h3>
+              <p>{body}</p>
+            </li>
+          ))}
+        </ol>
       </section>
     </main>
   );
