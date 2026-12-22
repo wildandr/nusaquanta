@@ -10,7 +10,7 @@ import { getProjectCards } from '@/lib/queries';
 const experience = [
   [20, 'Workplace safety', 'AI Safety Monitoring', 'Review CCTV alerts for missing hard hats, fire and smoke.'],
   [13, 'Public sector', 'BP2MI', 'Indonesian workers can find training and support before moving abroad.'],
-  [3, 'Education', 'Universitas Gadjah Mada', 'New students can look up their group and orientation schedule.'],
+  [15, 'Event', 'Lustrum KMTSL', 'Students and alumni can explore the anniversary program and plan which events to attend.'],
   [1, 'Healthcare', 'Senyumin', 'Dentists can record findings during school screenings.'],
   [17, 'Travel', 'PT Paradiso Mitra Wisata', 'Travel agents can check a reservation and see who booked it.'],
 ];
