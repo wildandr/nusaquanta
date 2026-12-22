@@ -1,9 +1,20 @@
 [
   {
+    "id": 20,
+    "title": "Averta AI Video Intelligence",
+    "slug": "averta",
+    "image": "/images/home/project/averta.png",
+    "categories": ["Workplace safety"],
+    "products": ["Machine learning", "Web dashboard"],
+    "detail": {
+      "description": "### At the gate\n\nAverta looks for people first, then checks each person for protective equipment. The green box marks a detected hard hat. An amber box asks the operator to check the footage. An obstructed view can hide a helmet.\n\n### Fire and smoke tests\n\nThe fire clip marks the first flame detection. The smoke clip follows a plume as it moves across a stairwell. Both tests use a cropped view of the area under observation.\n\n### About the recordings\n\nThese clips show recorded model results on test footage. Faces and location labels are obscured. Select an event to pause the recording and review the detection."
+    }
+  },
+  {
     "id": 1,
     "title": "Senyumin: Automated AI-Based Dental Disease Detection and Record System",
     "slug": "senyumin",
-    "image": "/images/home/project/1.png",
+    "image": "/images/home/project/17.png",
     "categories": [
       "Service",
       "Healthcare",
@@ -40,7 +51,7 @@
     "id": 2,
     "title": "Denteksi: Automated AI-Based Dental Disease Detection and Record System",
     "slug": "denteksi",
-    "image": "/images/home/project/2.png",
+    "image": "/images/home/project/16.png",
     "categories": [
       "Service",
       "Healthcare",
@@ -73,7 +84,7 @@
     "id": 3,
     "title": "PPSMB UGM 2023",
     "slug": "ppsmb-ugm-2023",
-    "image": "/images/home/project/3.png",
+    "image": "/images/home/project/15.png",
     "categories": [
       "Organizations and Non-Profit",
       "Event"
@@ -92,7 +103,7 @@
     "detail": {
       "headline": "PPSMB Pionir Gadjah Mada 2023",
       "description": "# About The Project\n\nThe PPSMB UGM 2023 website is an information portal designed specifically for new students at Gadjah Mada University. This platform provides essential information about university events, group cluster searches, and even features an augmented reality component to enhance user engagement. The website has seen impressive traction, with approximately 70,000 users accessing it within just two weeks of its launch. Built using Next.js for a robust, dynamic user experience and AR.js to integrate augmented reality functionalities, this website aims to deliver a comprehensive and innovative information hub for new students.\n\n## Goals:\n- To provide a centralized information resource for new students, ensuring they have easy access to all necessary details about university events and activities.\n- To facilitate the search and identification of group clusters, helping students find and connect with their assigned groups seamlessly.\n- To integrate augmented reality features, enhancing the overall user experience and making the information more interactive and engaging.\n- To achieve high user engagement and satisfaction, as evidenced by the substantial user base within a short period.\n\n## The User & Audience\n- New students at Gadjah Mada University who need comprehensive information about the university's orientation events and activities.\n- University staff and organizers who require an efficient platform to disseminate information and manage event logistics.\n- Parents and guardians who may seek information about their children's orientation process and university activities.\n\n## Development Scope\n- **Front-End Development:** Utilizing Next.js to create a dynamic, responsive, and user-friendly interface that caters to the needs of new students.\n- **Back-End Integration:** Ensuring seamless data flow and real-time updates through robust back-end support using STRAPI.\n- **Augmented Reality Integration:** Implementing AR.js to provide innovative augmented reality features that enhance user interaction with the website.\n- **User Engagement and Analytics:** Monitoring and analyzing user engagement to continually improve the website's functionality and user experience.\n- **Scalability and Performance:** Designing the website to handle high traffic volumes, as demonstrated by its ability to support 70,000 users within two weeks.\n\n## Process\n### Requirement Gathering:\nThe initial phase involved identifying the needs and expectations of new students, university staff, and other stakeholders. This was achieved through surveys and interviews, which provided detailed insights into the functional and non-functional requirements of the website. All gathered information was meticulously documented to guide the subsequent phases.\n\n### Planning and Design:\nFollowing the requirement gathering, a comprehensive project plan was developed, outlining timelines and milestones. The design phase focused on creating the website architecture and user interface, with wireframes and mockups prepared for stakeholder review. Feedback from stakeholders was incorporated to ensure the design met all user needs and expectations.\n\n### Development:\nThe development phase saw the actual building of the website. Front-end development was carried out using Next.js to create a dynamic and responsive user interface. Simultaneously, back-end development ensured seamless data flow and real-time updates. This phase also included the integration of AR.js to provide augmented reality features, enhancing user interaction with the website.\n\n### Testing:\nRigorous testing was conducted to ensure the website functioned as intended. This included unit tests, integration tests, and system tests. User\n",
-      "client": "Volunteering Activity on Student orientation at Universitas Gadjah Mada",
+      "client": "Universitas Gadjah Mada orientation volunteer team",
       "year": "2023"
     }
   },
@@ -100,7 +111,7 @@
     "id": 4,
     "title": "Scanocular",
     "slug": "scanocular",
-    "image": "/images/home/project/4.png",
+    "image": "/images/home/project/14.png",
     "categories": [
       "Service",
       "Organizations and Non-Profit",
@@ -133,7 +144,7 @@
     "id": 5,
     "title": "Herbacare",
     "slug": "herbacare",
-    "image": "/images/home/project/5.png",
+    "image": "/images/home/project/13.png",
     "categories": [
       "Healthcare",
       "Service",
@@ -163,7 +174,7 @@
     "id": 6,
     "title": "Reconchain",
     "slug": "reconchain",
-    "image": "/images/home/project/6.png",
+    "image": "/images/home/project/12.png",
     "categories": [
       "Service",
       "Organizations and Non-Profit",
@@ -193,7 +204,7 @@
     "id": 7,
     "title": "COVCHAIN",
     "slug": "covchain",
-    "image": "/images/home/project/7.png",
+    "image": "/images/home/project/11.png",
     "categories": [
       "Service",
       "Healthcare"
@@ -223,7 +234,7 @@
     "id": 8,
     "title": "BEM KM UGM: Empowering Student Leadership Through a Comprehensive Online Platform",
     "slug": "bem-km-ugm",
-    "image": "/images/home/project/8.png",
+    "image": "/images/home/project/10.png",
     "categories": [
       "Service",
       "Organizations and Non-Profit",
@@ -319,7 +330,7 @@
     "id": 10,
     "title": "Finnovate: Empowering Financial Literacy and Management",
     "slug": "finnovate",
-    "image": "/images/home/project/10.png",
+    "image": "/images/home/project/19.png",
     "categories": [
       "Service",
       "Education"
@@ -373,7 +384,7 @@
     "id": 11,
     "title": "Propertio: Simplifying Property Management with a User-Friendly App",
     "slug": "propertio",
-    "image": "/images/home/project/11.png",
+    "image": "/images/home/project/18.png",
     "categories": [
       "Service",
       "Dashboard"
@@ -401,15 +412,15 @@
     "detail": {
       "headline": "Propertio",
       "description": "# About The Project\n\nThe Propertio Android application is designed to facilitate property developers in managing their projects. The application aims to provide an efficient platform for developers to handle their projects, units, and communication with clients.\n\n## Goals\n\nThe main goals of the Propertio application include:\n- Simplifying project management for property developers.\n- Enhancing communication between developers and clients.\n- Providing a user-friendly interface for managing property units.\n\n## The User & Audience\n\nThe primary users of the Propertio application are property developers who need a streamlined way to manage their projects and units. The application is also intended for clients who interact with developers to view project details and communicate their needs.\n\n## Development Scope\n\nThe development scope of the Propertio application includes:\n- **Front-End Development**: Utilizing Kotlin to create a dynamic, responsive, and user-friendly interface that caters to the needs of property developers and clients.\n- **Back-End Integration**: Leveraging Laravel to ensure seamless data flow and real-time updates through robust back-end support.\n- **Project and Unit Management**: Providing tools for developers to efficiently manage their projects and property units.\n- **Client Communication**: Implementing features for effective communication between developers and clients.\n- **Database Integration**: Utilizing MySQL for efficient data handling and storage through integration with relevant databases.\n- **Design and Prototyping**: Using Figma to create detailed designs and interactive prototypes that ensure a seamless user experience and gather early feedback from stakeholders.\n\n## Process\n\nThe development process of the Propertio application follows standard software engineering practices, including:\n- **Requirement Analysis**: Gathering and documenting user needs through surveys, interviews, and stakeholder consultations.\n- **Design Phase**: Outlining the architecture and interface of the application using Figma to create wireframes, mockups, and interactive prototypes for stakeholder review and feedback.\n- **Implementation Phase**: Developing the application based on design specifications, utilizing Kotlin for front-end development and Laravel for back-end integration. MySQL will be used for database management to ensure efficient data handling and storage.\n- **Testing Phase**: Conducting unit tests, integration tests, and system tests to ensure the application functions correctly and meets user requirements. User acceptance testing (UAT) is performed with a group of property developers and clients to gather feedback and make necessary adjustments.\n- **Deployment Phase**: Preparing the production environment and ensuring all configurations are in place. The application is then deployed to the server, and final checks are conducted to ensure everything is functioning correctly before the official launch.\n- **Maintenance Phase**: Providing ongoing support and updates to ensure the application remains a valuable resource for property developers and clients. Continuous monitoring of application performance and user engagement is conducted, and feedback is collected for continuous improvements.\n",
-      "client": "2023",
-      "year": "PT Citra Numusi Birawa (CINURAWA)"
+      "client": "PT Citra Numusi Birawa (CINURAWA)",
+      "year": "2023"
     }
   },
   {
     "id": 12,
     "title": "VerdeWoods: Modernizing Hospitality with Seamless Cabin Reservations",
     "slug": "verdewoods",
-    "image": "/images/home/project/12.png",
+    "image": "/images/home/project/8.png",
     "categories": [
       "Service",
       "Dashboard"
@@ -443,7 +454,7 @@
     "id": 13,
     "title": "Siap Pintar BP2MI: Accessible Education Resources for Indonesian Migrants",
     "slug": "bp2mi",
-    "image": "/images/home/project/13.png",
+    "image": "/images/home/project/7.png",
     "categories": [
       "Organizations and Non-Profit",
       "Service",
@@ -484,7 +495,7 @@
     "id": 14,
     "title": "PIONIR Gadjah Mada 2024: Showcasing Tradition and Innovation",
     "slug": "pionir2024",
-    "image": "/images/home/project/14.png",
+    "image": "/images/home/project/6.png",
     "categories": [
       "Organizations and Non-Profit",
       "Event",
@@ -516,7 +527,7 @@
     "id": 15,
     "title": "Lustrum XI KMTSTL: Celebrating a Decade of Civil Engineering Excellence",
     "slug": "lustrum-kmtsl",
-    "image": "/images/home/project/15.png",
+    "image": "/images/home/project/5.png",
     "categories": [
       "Event",
       "Company Profile"
@@ -553,7 +564,7 @@
     "id": 16,
     "title": "Gadjah Mada Entrepreneur Expo",
     "slug": "gadjah-mada-entrepreneur-expo",
-    "image": "/images/home/project/16.png",
+    "image": "/images/home/project/3.png",
     "categories": [
       "Event",
       "Organizations and Non-Profit",
@@ -581,7 +592,7 @@
     "id": 17,
     "title": "Paradisonesia",
     "slug": "paradisonesia",
-    "image": "/images/home/project/17.png",
+    "image": "/images/home/project/2.png",
     "categories": [
       "Service",
       "Dashboard"
@@ -611,7 +622,7 @@
     "id": 18,
     "title": "Komatik UGM Website",
     "slug": "komatik",
-    "image": "/images/home/project/18.png",
+    "image": "/images/home/project/1.png",
     "categories": [
       "Organizations and Non-Profit",
       "Company Profile"

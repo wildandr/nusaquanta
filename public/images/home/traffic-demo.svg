@@ -1,0 +1,44 @@
+<svg viewBox="0 0 800 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="road" x2="0" y2="1">
+      <stop stop-color="#151720"/><stop offset=".5" stop-color="#333343"/><stop offset="1" stop-color="#12131c"/>
+    </linearGradient>
+    <linearGradient id="body" x2="0" y2="1">
+      <stop stop-color="#dddfe4"/><stop offset=".1" stop-color="#fff"/><stop offset=".55" stop-color="#c2c4d0"/><stop offset=".92" stop-color="#77798b"/><stop offset="1" stop-color="#323242"/>
+    </linearGradient>
+    <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse"><path d="M0 3.5H4" stroke="#060412" stroke-opacity=".21"/></pattern>
+    <pattern id="paint" width="120" height="7" patternUnits="userSpaceOnUse"><path d="M0 3H56" stroke="#cdccd4" stroke-width="3"/></pattern>
+    <g id="car">
+      <rect x="-67" y="-20" width="140" height="59" rx="16" fill="#05060b" opacity=".7"/>
+      <path d="M-58 -26Q-68 -25 -69 -15V15Q-67 26 -58 26Q1 31 55 25Q70 23 70 14V-14Q69 -25 55 -26Q0 -30 -58 -26" fill="url(#body)"/>
+      <path d="M-52 -17Q-55 0 -52 17L-36 20L-34 -20ZM21 -20L40 -17Q46 0 40 17L21 20Q26 0 21 -20M-42 -22L-14 -26H20L34 -22ZM-42 22L-14 26H20L34 22Z" fill="#171926"/>
+      <path d="M38 -15L24 -18L27 13Z" fill="#686880"/>
+      <path d="M-65 -19V-9M-65 9V19" stroke="#ff704a" stroke-width="4"/>
+      <path d="M62 -21L68 -11M62 21L68 11" stroke="white" stroke-width="5"/>
+      <path d="M20 27L25 33M20 -27L25 -33" stroke="#ccc" stroke-width="4"/>
+    </g>
+    <g id="mark" stroke="#c1fc42">
+      <rect x="-82" y="-49" width="164" height="98" fill="#beff2e" fill-opacity=".055"/>
+      <path d="M-82 -37V-49H-70M70 -49H82V-37M82 37V49H70M-70 49H-82V37" stroke-width="3"/>
+      <path d="M-82 -68H-9V-49H-82Z" fill="#c1fc42"/>
+      <text x="-75" y="-54" fill="#12151a" stroke="none" font-family="monospace" font-size="13">VEHICLE</text>
+    </g>
+  </defs>
+  <rect width="800" height="300" fill="#14141f"/>
+  <g transform="rotate(-13 400 150)">
+    <path d="M-100 -32H900V330H-100Z" fill="url(#road)"/>
+    <path d="M-100 -14H900M-100 312H900" stroke="#8e8b97" stroke-width="7"/>
+    <path d="M-100 -3H900M-100 302H900" stroke="#b6b7bf" stroke-width="2"/>
+    <path d="M-100 96H900V103H-100ZM-100 196H900V203H-100Z" fill="url(#paint)"/>
+    <path d="M672 2V300" stroke="white" stroke-width="7" opacity=".7"/>
+    <path d="M692 16H789M692 43H789M692 70H789M692 97H789M692 124H789M692 151H789M692 178H789M692 205H789M692 232H789M692 259H789M692 286H789" stroke="#cacbd6" stroke-width="14" opacity=".52"/>
+    <use href="#car" transform="translate(208 49)"/>
+    <use href="#car" transform="translate(440 151)" opacity=".95"/>
+    <use href="#car" transform="translate(591 249)" opacity=".68"/>
+    <use href="#car" transform="translate(50 149)" opacity=".45"/>
+  </g>
+  <rect width="800" height="300" fill="url(#scan)"/>
+  <use href="#mark" x="190" y="95"/>
+  <use href="#mark" x="439" y="142"/>
+  <use href="#mark" x="608" y="204"/>
+</svg>

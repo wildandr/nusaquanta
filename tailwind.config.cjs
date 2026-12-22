@@ -28,6 +28,10 @@ module.exports = {
         900: 900,
       },
       colors: {
+        ink: "var(--ink)",
+        accent: "var(--accent)",
+        muted: "var(--muted)",
+        line: "rgb(var(--line) / <alpha-value>)",
         primary: "#B8E930",
         secondary: "#601FEB",
         tertiary: "#046878",

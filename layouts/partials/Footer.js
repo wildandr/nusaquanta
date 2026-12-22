@@ -1,82 +1,39 @@
-import React from "react";
-import { FaInstagram, FaLinkedin, FaGithub, FaTwitter, FaEnvelope } from "react-icons/fa"; // Import icons from react-icons
-import { Si99Designs } from "react-icons/si";
-import { FaSquareXTwitter } from "react-icons/fa6";
-import Image from "next/image";
-import ContactForm from "@partials/ContactForm";
+import LinkArrow from '@components/LinkArrow';
+import Image from 'next/image';
+import Link from 'next/link';
+import ContactForm from '@partials/ContactForm';
 
 export default function Footer() {
-  const icons = [
-    FaInstagram, // Settings icon
-    FaLinkedin,
-    FaGithub,
-    FaSquareXTwitter,
-    Si99Designs,
-    // Add more icons as needed
-  ];
-
   return (
-    <div>
-      <footer className="footer lg:container lg:mx-auto mt-8">
-        <div className="flex">
-          <div className="footer-content w-full">
-            <div className="flex flex-col px-4 lg:px-0 mx-auto lg:relative">
-              <div className="lg:absolute lg:w-full lg:h-full  lg:justify-center lg:flex">
-                <div className="py-8 lg:py-0 max-w-sm items-center w-full">
-                  <ContactForm />
-                </div>
-              </div>
-
-              <div className=" max-w-sm lg:my-6">
-                <div className=" py-2 flex items-center">
-                  <Image
-                    src="/images/home/ornamen_bintang.svg"
-                    alt="ornamen"
-                    width={1000}
-                    height={1000}
-                    className="w-[40px] h-[40px]"
-                  />
-                  <p className="text-[40px] text-primary font-700 ml-2">
-                    Nusa Quanta
-                  </p>
-                </div>
-
-                <div className=" py-6 flex items-center">
-                  {icons.map((Icon, index) => (
-                    <div
-                      key={index}
-                      className="rounded-full overflow-hidden border bg-black border-gray-300 w-[48px] h-[48px] flex items-center justify-center mr-2"
-                    >
-                      <Icon className="w-[20px] h-[20px] " />{" "}
-                      {/* Render each icon */}
-                    </div>
-                  ))}
-                </div>
-
-                <div className="flex flex-col py-6 gap-2">
-                  <p className="font-reddit-sans text-justify text-[16px] font-500">
-                    Sleman Regency Special Region <br></br> of Yogyakarta,
-                    Indonesia
-                  </p>
-                  <a
-                    href="mailto:hello@nusaquanta.tech"
-                    className="font-reddit-sans text-[16px] font-500 text-primary flex items-center gap-2 w-fit hover:underline"
-                  >
-                    <FaEnvelope className="w-[16px] h-[16px]" />
-                    hello@nusaquanta.tech
-                  </a>
-                </div>
-              </div>
-            </div>
-            <div className="flex justify-center w-full ">
-              <p className="text-[8px] font-500 py-4 font-reddit-sans lg:text-[16px]">
-                COPYRIGHT&copy; {new Date().getFullYear()} by Nusa Quanta All
-                rights reserved.
-              </p>
-            </div>
+    <footer id="contact" className="scroll-mt-20 border-t border-white/15 bg-black px-5 pt-24 font-reddit-sans text-white md:px-10 lg:px-16 lg:pt-32">
+      <div className="footer-content">
+        <div className="footer-inquiry mx-auto grid max-w-[1480px] gap-14 lg:grid-cols-[1fr_.7fr] lg:gap-20">
+          <div>
+            <p className="footer-label text-xs font-bold uppercase tracking-[.22em] text-primary">Tell us about your project</p>
+            <h2 className="mt-7 max-w-3xl text-5xl font-semibold leading-[.96] tracking-[-.055em] md:text-7xl lg:text-8xl">
+              What are you<br /><span className="text-primary">working on?</span>
+            </h2>
+            <p className="mt-8 max-w-lg text-lg leading-relaxed text-white/60">Tell us who will use it and what they need to do. A few sentences are enough.</p>
+            <a href="mailto:hello@nusaquanta.tech" className="mt-8 inline-block border-b border-primary pb-2 text-lg font-semibold text-primary hover:text-white focus-visible:outline focus-visible:outline-primary">hello@nusaquanta.tech <LinkArrow /></a>
           </div>
+          <div className="footer-form rounded-2xl border border-white/20 bg-[#111510] p-6 md:p-8"><ContactForm /></div>
         </div>
-      </footer>
-    </div>
+        <div className="footer-info mx-auto mt-24 flex max-w-[1480px] flex-col justify-between gap-7 border-t border-white/20 py-7 text-sm text-white/50 md:flex-row md:items-center">
+          <div className="flex items-center gap-3">
+            <Image src="/images/home/main_logo.svg" alt="Nusa Quanta logo" width={32} height={34} loading="eager" />
+            <span>Nusa Quanta · Yogyakarta, Indonesia</span>
+          </div>
+          <nav aria-label="Footer navigation" className="flex gap-6">
+            <Link href="/" className="hover:text-primary">Home</Link>
+            <Link href="/project" className="hover:text-primary">Work</Link>
+          </nav>
+          <p>© {new Date().getFullYear()} Nusa Quanta</p>
+        </div>
+        <div className="studio-signature" aria-hidden="true">
+          <Image src="/images/home/main_logo.svg" width={195} height={205} alt="" />
+          <span>Nusa Quanta</span>
+        </div>
+      </div>
+    </footer>
   );
 }

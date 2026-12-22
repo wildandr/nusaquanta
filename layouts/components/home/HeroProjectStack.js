@@ -1,6 +1,7 @@
 "use client";
+import LinkArrow from "@components/LinkArrow";
 
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { AnimatePresence, motion, useMotionValue, useSpring } from "framer-motion";
@@ -97,7 +98,7 @@ function ProjectCard({ card, isFront, reduceMotion, onDismiss }) {
             className="text-2xl text-primary transition-transform group-hover:-translate-y-1 group-hover:translate-x-1"
             aria-hidden="true"
           >
-            ↗
+            <LinkArrow />
           </span>
         </div>
         <motion.span
@@ -136,29 +137,17 @@ export default function HeroProjectStack({ cards = [], intervalMs = 5000 }) {
   }, []);
 
   useEffect(() => {
-    if (reduceMotion || cards.length < 3) return;
+    if (reduceMotion || cards.length < 3 || !frontCard || !backCard) return;
     const timer = window.setInterval(() => {
-      if (document.visibilityState === "visible") {
-        setFrontCard((currentFront) => {
-          // kartu belakang naik ke depan; kartu acak baru masuk sebagai belakang
-          setBackCard((currentBack) => {
-            const pool = cards.filter(
-              (c) => c.id !== currentFront.id && c.id !== currentBack.id
-            );
-            return pool.length > 0
-              ? pool[Math.floor(Math.random() * pool.length)]
-              : currentFront; // fallback (tidak terjadi dengan 18 kartu)
-          });
-          return cards.find((c) => c.id === backCardIdRef.current) ?? currentFront;
-        });
-      }
+      if (document.visibilityState !== "visible") return;
+      const pool = cards.filter(
+        (card) => card.id !== frontCard.id && card.id !== backCard.id
+      );
+      setFrontCard(backCard);
+      setBackCard(pool[Math.floor(Math.random() * pool.length)] ?? frontCard);
     }, intervalMs);
     return () => window.clearInterval(timer);
-  }, [cards, intervalMs, reduceMotion]);
-
-  // lacak id kartu belakang terkini untuk dipromosikan (tanpa race state)
-  const backCardIdRef = useRef(backCard?.id);
-  backCardIdRef.current = backCard?.id;
+  }, [cards, intervalMs, reduceMotion, frontCard, backCard]);
 
   if (cards.length < 2 || !frontCard || !backCard) return null;
 
@@ -185,7 +174,7 @@ export default function HeroProjectStack({ cards = [], intervalMs = 5000 }) {
         />
       </AnimatePresence>
       <div className="pointer-events-none absolute bottom-[6%] left-0 z-[3] -rotate-[7deg] rounded-full border border-dashed border-primary bg-black px-5 py-3 text-[10px] font-bold uppercase tracking-widest text-primary md:text-xs">
-        Ideas into use ↗
+        Ideas into use <LinkArrow />
       </div>
     </div>
   );

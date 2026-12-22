@@ -1,33 +1,36 @@
 import "./globals.css";
+import "./studio.css";
 import Header from "@partials/Header";
-import config from "@config/config.json";
 import Footer from "@partials/Footer";
 import SmoothScrolling from "@components/smooth-scroll/SmoothScrolling";
 
 const siteUrl = "https://nusaquanta.tech";
+const deploymentUrl = process.env.VERCEL_PROJECT_PRODUCTION_URL
+  ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}`
+  : "https://nusaquanta-blue.vercel.app";
 
 export const metadata = {
-  metadataBase: new URL(siteUrl),
+  metadataBase: new URL(deploymentUrl),
   title: {
-    default: "PT Nusa Quanta Indonesia — AI, Quantitative Analysis & Data Engineering",
+    default: "Nusa Quanta | Technology & Engineering Partner",
     template: "%s | Nusa Quanta",
   },
   description:
-    "Perusahaan software engineering Indonesia yang berfokus pada AI, analisis kuantitatif, dan data engineering. Lihat portofolio project kami.",
+    "Nusa Quanta builds custom software, trains AI models and prototypes connected hardware in Yogyakarta, Indonesia. Explore our projects and try the CCTV demo.",
   keywords: [
     "Nusa Quanta",
     "software engineering Indonesia",
     "AI Indonesia",
     "data engineering",
-    "quantitative analysis",
+    "computer vision",
     "machine learning",
   ],
   alternates: {
-    canonical: "/",
+    canonical: siteUrl,
   },
   openGraph: {
     type: "website",
-    locale: "id_ID",
+    locale: "en_US",
     url: siteUrl,
     siteName: "Nusa Quanta",
   },
@@ -43,10 +46,11 @@ const jsonLd = {
   name: "PT Nusa Quanta Indonesia",
   url: siteUrl,
   email: "hello@nusaquanta.tech",
-  description: config.metadata.meta_description,
+  description:
+    "Nusa Quanta builds software and computer vision systems and prototypes connected devices in Yogyakarta, Indonesia.",
   knowsAbout: [
     "Artificial Intelligence",
-    "Quantitative Analysis",
+    "Computer Vision",
     "Data Engineering",
     "Software Development",
   ],
@@ -54,8 +58,13 @@ const jsonLd = {
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="id">
+    <html lang="en" suppressHydrationWarning>
       <head>
+        <script dangerouslySetInnerHTML={{ __html: `
+          try {
+            if (localStorage.getItem('nq-theme') === 'light') document.documentElement.dataset.studioTheme = 'light';
+          } catch {}
+        ` }} />
         <link
           rel="preload"
           href="https://fonts.googleapis.com/css2?family=Reddit+Sans:ital,wght@0,200..900;1,200..900&display=swap"
